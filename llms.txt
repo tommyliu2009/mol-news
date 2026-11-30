@@ -4,11 +4,25 @@
 
 - 網址：https://web10.subsidyking.tw/
 - 主題：勞動部新聞與就業政策
-- 更新：2026-11-30（每日自動更新）
+- 更新：2026-12-01（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-12-01 小心黃牛就在你身邊！ 自己的給付自己辦，千萬別上當！：https://events.bli.gov.tw/Activities/202612_02/
+- 2026-12-01 國民年金保費多元繳費超便利！：https://events.bli.gov.tw/Activities/202612_03/
+- 2026-11-30 技術士技能檢定收費標準自116年1月1日起酌調 政府編列1億元吸收漲幅兼顧檢定品質與考生權益：https://www.mol.gov.tw/1607/1632/1633/101424/?cprint=pt
+- 2026-11-30 職安署函頒「辦理推土機、挖掘機、鏟裝機及裝載機安全衛生教育訓練作業規定」，並自116年1月1日生效：https://www.osha.gov.tw/48110/48417/48423/218016/post
+- 2026-11-30 10.特別加保之職災保險費率如何訂定？：https://www.bli.gov.tw/0105934.html
+- 2026-11-30 自115年12月1日起，新增全家便利商店各門市之多媒體事務機（FamiPort）作為災保特別加保之申報管道：https://www.bli.gov.tw/0110331.html
+- 2026-11-30 特別加保擴增申辦管道，臨時上工加保便利再升級：https://www.bli.gov.tw/0110354.html
+- 2026-11-30 【決標】116年度身心障礙者及學員輔導計畫：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346218.xml
+- 2026-11-30 【決標】116年度第1次委託辦理失業者職業訓練-專案類-(高齡者)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346288.xml
+- 2026-11-30 【決標】115年設計製造股、動力機械股及營建管理股冷氣18台採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346797.xml
+- 2026-11-30 【經公開評選或公開徵求之限制性招標】委託辦理116年至117年輔導管理「多元陪伴照顧服務試辦計畫」：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-3-71179906.xml
+- 2026-11-30 【經公開評選或公開徵求之限制性招標】116-117年度志清大樓暨勞動部專屬區域物業管理專業服務勞務採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-3-71180416.xml
+- 2026-11-30 【公開招標】自辦職業訓練─116年水電空調職類材料開口契約：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180305.xml
+- 2026-11-30 【公開取得報價單或企劃書】五股職業訓練場七樓教室局部整修工程委託規劃設計監造技術服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=ttd-71404083.xml
 - 2026-11-28 勞動部勞工保險局115年度永和4樓倉庫檔案架汰舊換新案：https://www.bli.gov.tw/0110353.html
 - 2026-11-28 2-17自營作業者委託轉帳代繳勞工退休金約定書：https://www.bli.gov.tw/0109782.html
 - 2026-11-28 11. 我已經繳完國民年金保險費，如何知道勞保局有沒有入帳？：https://www.bli.gov.tw/0108190.html
@@ -20,20 +34,6 @@
 - 2026-11-27 職業安全衛生署北區職業安全衛生中心訂於115年12月10日（星期四）上午8時50分舉辦「高危害性化學品危害預防」說明會，歡迎踴躍報名參加。：https://www.osha.gov.tw/48110/48417/48425/216787/post
 - 2026-11-27 職業安全衛生署北區職業安全衛生中心訂於115年12月15日（星期二）8時50分與花蓮慈濟醫院共同辦理「高危害性化學品危害預防」說明會，歡迎踴躍報名參加。：https://www.osha.gov.tw/48110/48417/48425/216807/post
 - 2026-11-27 桃竹苗銀髮中心攜手美商德盟推職場體驗！時薪225元讓求職者現場「看好再決定」！：https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=92C0B5548B3192B3
-- 2026-11-27 國民年金保險費網路繳費：https://www.bli.gov.tw/0016056.html
-- 2026-11-27 高雄市政府政風處115年度「能源轉型 廉『結』透 明」專案宣導系列媒材：https://www.osha.gov.tw/48110/48461/48591/48593/217964/post
-- 2026-11-27 職業安全衛生署北區職業安全衛生中心訂於115年12月8日（星期二）8時50分與花蓮慈濟醫院共同辦理「高危害性化學品危害預防」說明會，歡迎踴躍報名參加。：https://www.osha.gov.tw/48110/48417/48425/216803/?cprint=pt
-- 2026-11-27 【決標】116年度第1次委託辦理失業者職業訓練-營造類：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344295.xml
-- 2026-11-27 【決標】115年學員宿舍公共空間改善工程案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344879.xml
-- 2026-11-27 【決標】116年技能扎根及推廣案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344886.xml
-- 2026-11-27 【決標】116~117年度園區清潔維護勞務採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71345380.xml
-- 2026-11-27 【決標】116年辦公廳舍清潔維護勞務採購後續擴充：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71345688.xml
-- 2026-11-27 【公開招標】勞動部勞工保險局116年度承保異動表及各項欠費憑證資料調還卷委外作業案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-1-71178408.xml
-- 2026-11-27 【公開招標】116年度電氣技術人員登記、駐點服務暨設備保養：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-1-71178559.xml
-- 2026-11-27 【經公開評選或公開徵求之限制性招標】116年度外國專業人員申審整合系統功能調整暨維運案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-3-71177969.xml
-- 2026-11-27 【經公開評選或公開徵求之限制性招標】116年自辦訓練職能課程認證委託計畫：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=TIQ-3-71178129.xml
-- 2026-11-27 【決標】116年度第1次委託辦理失業者職業訓練-其他類：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71344298.xml
-- 2026-11-27 【決標】116年青年職涯發展中心策展維護案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261127&fn=BDM-1-71345048.xml
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/

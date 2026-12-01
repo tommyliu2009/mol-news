@@ -4,36 +4,36 @@
 
 - 網址：https://web10.subsidyking.tw/
 - 主題：勞動部新聞與就業政策
-- 更新：2026-12-01（每日自動更新）
+- 更新：2026-12-02（每日自動更新）
 - 資料來源：各機關官方網站與媒體原文，每則附原始出處連結
 - 維護：仁禾管理顧問
 
 ## 最新內容
+- 2026-12-02 失業被保險人及其眷屬健保費補助：https://www.mol.gov.tw/1607/28690/82583/82586/95753/99565/lpsimplelist?Page=1&PageSize=10
 - 2026-12-01 小心黃牛就在你身邊！ 自己的給付自己辦，千萬別上當！：https://events.bli.gov.tw/Activities/202612_02/
 - 2026-12-01 國民年金保費多元繳費超便利！：https://events.bli.gov.tw/Activities/202612_03/
-- 2026-11-30 技術士技能檢定收費標準自116年1月1日起酌調 政府編列1億元吸收漲幅兼顧檢定品質與考生權益：https://www.mol.gov.tw/1607/1632/1633/101424/?cprint=pt
-- 2026-11-30 職安署函頒「辦理推土機、挖掘機、鏟裝機及裝載機安全衛生教育訓練作業規定」，並自116年1月1日生效：https://www.osha.gov.tw/48110/48417/48423/218016/post
-- 2026-11-30 10.特別加保之職災保險費率如何訂定？：https://www.bli.gov.tw/0105934.html
-- 2026-11-30 自115年12月1日起，新增全家便利商店各門市之多媒體事務機（FamiPort）作為災保特別加保之申報管道：https://www.bli.gov.tw/0110331.html
-- 2026-11-30 特別加保擴增申辦管道，臨時上工加保便利再升級：https://www.bli.gov.tw/0110354.html
-- 2026-11-30 【決標】116年度身心障礙者及學員輔導計畫：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346218.xml
-- 2026-11-30 【決標】116年度第1次委託辦理失業者職業訓練-專案類-(高齡者)：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346288.xml
-- 2026-11-30 【決標】115年設計製造股、動力機械股及營建管理股冷氣18台採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=BDM-1-71346797.xml
-- 2026-11-30 【經公開評選或公開徵求之限制性招標】委託辦理116年至117年輔導管理「多元陪伴照顧服務試辦計畫」：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-3-71179906.xml
-- 2026-11-30 【經公開評選或公開徵求之限制性招標】116-117年度志清大樓暨勞動部專屬區域物業管理專業服務勞務採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-3-71180416.xml
-- 2026-11-30 【公開招標】自辦職業訓練─116年水電空調職類材料開口契約：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=TIQ-1-71180305.xml
-- 2026-11-30 【公開取得報價單或企劃書】五股職業訓練場七樓教室局部整修工程委託規劃設計監造技術服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261130&fn=ttd-71404083.xml
-- 2026-11-28 勞動部勞工保險局115年度永和4樓倉庫檔案架汰舊換新案：https://www.bli.gov.tw/0110353.html
-- 2026-11-28 2-17自營作業者委託轉帳代繳勞工退休金約定書：https://www.bli.gov.tw/0109782.html
-- 2026-11-28 11. 我已經繳完國民年金保險費，如何知道勞保局有沒有入帳？：https://www.bli.gov.tw/0108190.html
-- 2026-11-27 新竹就業中心訂於12月14日(星期一 )13:00~17:00，辦理：https://thmr.wda.gov.tw/News_Content.aspx?n=DB16A30E69ED016B&sms=EC0931DF6A3357E3&s=BEDFE3EDE7CCCC7D
-- 2026-11-27 因應投保薪資(月提繳)分級表修正，勞保局主動辦理投保薪資及提繳工資逕調作業：https://www.bli.gov.tw/0110350.html
-- 2026-11-27 桃竹苗分署【微光市集・創業分享會】邀您一起來逛市集、聽故事、感受創業熱情！：https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=1AAAD831E9E6CB5B
-- 2026-11-27 務農致病也有保！農民罹患職業病可申請農職保給付：https://www.bli.gov.tw/0110349.html
-- 2026-11-27 「最高檢察署選舉特別企劃 EP.1 辨識虛假訊息、EP.2 嚴防境外勢力、EP.3 拒絕賭盤影響」：https://www.osha.gov.tw/48110/48461/48591/48593/217993/post
-- 2026-11-27 職業安全衛生署北區職業安全衛生中心訂於115年12月10日（星期四）上午8時50分舉辦「高危害性化學品危害預防」說明會，歡迎踴躍報名參加。：https://www.osha.gov.tw/48110/48417/48425/216787/post
-- 2026-11-27 職業安全衛生署北區職業安全衛生中心訂於115年12月15日（星期二）8時50分與花蓮慈濟醫院共同辦理「高危害性化學品危害預防」說明會，歡迎踴躍報名參加。：https://www.osha.gov.tw/48110/48417/48425/216807/post
-- 2026-11-27 桃竹苗銀髮中心攜手美商德盟推職場體驗！時薪225元讓求職者現場「看好再決定」！：https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=92C0B5548B3192B3
+- 2026-12-01 桃竹苗區銀髮人才資源中心12月19日 邀您一起來參加銀色計畫：冬日解謎任務！：https://thmr.wda.gov.tw/News_Content.aspx?n=DE4C0FE1DE37E6E0&sms=6A5E82A16F18A41D&s=70880F962D7CC132
+- 2026-12-01 北分署轄區5單位獲金展獎 從人才培育、創新服務到職務調整 助身心障礙者穩定就業：https://tkyhkm.wda.gov.tw/News_Content.aspx?n=FE04360B3F5FF536&sms=45F7BA4F91C26F12&s=6E80036D53A821A7
+- 2026-12-01 勞動部第23屆金展獎表揚33家績優單位 首設就業支持組深化職場共融：https://www.mol.gov.tw/1607/1632/1633/101437/?cprint=pt
+- 2026-12-01 職場安全 尊嚴勞動！勞安所115年研究成果發表會登場，聚焦智慧科技減災與勞動福祉提昇：https://www.ilosh.gov.tw/90734/90769/90771/212705/?cprint=pt
+- 2026-12-01 職安署與連江縣政府共同辦理缺氧及局限空間危害預防說明會，強化業者及工作者危害辨識知能：https://www.osha.gov.tw/48110/48417/48423/218114/post
+- 2026-12-01 補助加碼！辦訓更彈性！勞動部修正「企業人力資源提升計畫」及「小型企業人力提升計畫」：https://www.mol.gov.tw/1607/1632/1633/101431/post
+- 2026-12-01 [第二次公告]本所辦理「115年度RCA前受僱勞工健康追蹤檢查」專案，即日起請依第二次通知書函說明，前往預約檢查。：https://www.ilosh.gov.tw/90734/90769/90779/213210/?cprint=pt
+- 2026-12-01 14.特別加保制度申報並繳費後，如何查詢？：https://www.bli.gov.tw/0105938.html
+- 2026-12-01 【決標】116年度技能檢定電話服務業務委外作業：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347247.xml
+- 2026-12-01 【決標】朴子就業中心新港台辦公廳舍租賃案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347274.xml
+- 2026-12-01 【決標】AI培訓及顧問服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347802.xml
+- 2026-12-01 【決標】勞動部勞工保險局116年行動電話認證服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347859.xml
+- 2026-12-01 【決標】116年度委託民間機構辦理原住民及新住民專班職業訓練：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=BDM-1-71347985.xml
+- 2026-12-01 【公開取得報價單或企劃書】庇護轉銜輔導手冊及資源地圖編修計畫：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=TIQ-11-71180876.xml
+- 2026-12-01 【經公開評選或公開徵求之限制性招標】116年度本分署花蓮地區環境清潔勞務委外案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=TIQ-3-71180176.xml
+- 2026-12-01 【決標】116年度技術士技能檢定材料機械五金類開口契約：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=aaa-71350257.xml
+- 2026-12-01 【公開取得報價單或企劃書】116年勞工政策與職業安全衛生新聞輿情彙整通報勞務委外案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=ttd-71405649.xml
+- 2026-12-01 【經公開評選或公開徵求之限制性招標】116年度勞動部社群媒體經營管理及行銷案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=TIQ-3-71180946.xml
+- 2026-12-01 【公開取得報價單或企劃書】勞動部勞工保險局115年汰換冷氣採購案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=TIQ-11-71181710.xml
+- 2026-12-01 【公開招標】116年度移地訓練工業類訓練材料開口契約：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=TIQ-1-71179317.xml
+- 2026-12-01 【經公開評選或公開徵求之限制性招標】116年第二代全國身心障礙者職業重建個案服務資訊管理系統重構維護案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=TIQ-3-71180959.xml
+- 2026-12-01 【經公開評選或公開徵求之限制性招標】116年度勞動力就業市場資訊蒐集與分析服務案：https://web.pcc.gov.tw/prkms/tender/common/noticeDate/redirectPublic?ds=20261201&fn=TIQ-3-71181406.xml
 
 ## 相關網站
 - 補助王：https://www.subsidyking.tw/
